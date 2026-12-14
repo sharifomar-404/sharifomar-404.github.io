@@ -1,6 +1,6 @@
 # Omar Sharif – Portfolio
 
-Personal portfolio: Sales & Business Development · Web Developer · IT Helpdesk Support.
+Personal portfolio: Sales & Business Development · Web Developer.
 
 Live site: https://sharifomar-404.github.io/
 
