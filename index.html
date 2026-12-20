@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Omar Sharif | Portfolio</title>
-<meta name="claude:search" content="A one-page personal portfolio for a sales professional and web developer. Visitors see key numbers, an about section, a work timeline, four web projects with screenshots and live demo buttons, skills, certifications and contact links. Dark navy with teal accents, like a developer portfolio or online resume.">
+<meta name="claude:search" content="A one-page personal portfolio for a sales professional and web developer. Visitors see key numbers, an about section, a work timeline, five web projects with screenshots, live demo and code buttons, skills, certifications and contact links. Dark navy with teal accents, like a developer portfolio or online resume.">
 <meta name="description" content="Omar Sharif – Sales & Business Development and Web Developer in Jeddah, Saudi Arabia. Projects, experience and contact.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Omar Sharif | Sales · Web Development">
@@ -122,7 +122,7 @@ a{color:inherit}
 </style>
 <section class="stats" aria-label="Key numbers">
   <div class="wrap">
-    <div class="stat"><b>4</b><span>Live web projects</span></div>
+    <div class="stat"><b>5</b><span>Web projects built</span></div>
     <div class="stat"><b>10%</b><span>Sales growth contributed</span></div>
     <div class="stat"><b>200+</b><span>Customers managed in CRM</span></div>
     <div class="stat"><b>4</b><span>Languages spoken</span></div>
@@ -146,7 +146,7 @@ a{color:inherit}
     <div class="about">
       <div>
         <p>I'm a Jeddah-based professional who works where people and technology meet. In my day job I handle B2B sales and marketing for building materials: finding new clients, managing relationships in Zoho CRM, preparing quotations and following up until the deal is done.</p>
-        <p>I hold a Bachelor of Computer Applications, and outside work I build websites and web apps with HTML, CSS, JavaScript, Python and MySQL.</p>
+        <p>I hold a Bachelor of Computer Applications, and outside work I build websites and web apps with React, Tailwind CSS, JavaScript, HTML and CSS, plus Python and MySQL.</p>
         <p>I'm looking for roles in sales and business development or web development, where clear communication and technical skills both count.</p>
       </div>
       <div class="facts">
@@ -224,11 +224,12 @@ a{color:inherit}
 .tags span{font-size:13px;padding:3px 10px;border-radius:999px;background:rgba(46,196,182,.12);color:var(--acc);font-weight:500}
 .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
 .acts .btn{flex:1 1 120px}
+.note{font-size:13px;color:var(--soft);margin-top:-2px}
 </style>
 <section class="sec" id="projects">
   <div class="wrap">
     <h2>Projects</h2>
-    <p class="sub">Live websites and web apps. Open any demo on your phone, no download needed.</p>
+    <p class="sub">Websites and web apps I've built. Most have a live demo you can open on your phone.</p>
     <div class="cards" id="cards"></div>
   </div>
 </section>
@@ -290,6 +291,10 @@ a{color:inherit}
 {
   const GH = 'sharifomar-404';
   const projects = [
+    { repo:'ridejeddah', name:'RideJeddah Car Rental Website', img:'images/ridejeddah.jpg', art:'car', live:false,
+      desc:'A car rental website for Jeddah, built with React and Tailwind CSS.',
+      feat:['Search, filters, sorting and favourites','Booking form with live price and 15% VAT','English / Arabic (RTL) and dark mode'],
+      tags:['React','Tailwind CSS','React Router'] },
     { repo:'buildcore-website', name:'BuildCore Construction Website', img:'images/buildcore.jpg', art:'build',
       desc:'A multi-page website for a construction solutions company.',
       feat:['Hero image slider and product pages','Language switch and cookie consent','Responsive layout for phone and desktop'],
@@ -308,6 +313,7 @@ a{color:inherit}
       tags:['HTML','CSS','JavaScript'] }
   ];
   const arts = {
+    car:'<rect width="320" height="180" fill="#13233A"/><rect y="132" width="320" height="48" fill="#22344F"/><path d="M84 124l18-34h96l26 34h20a8 8 0 0 1 8 8v12H70v-12a8 8 0 0 1 8-8z" fill="#2EC4B6"/><path d="M110 96h36v26h-50zM154 96h40l18 26h-58z" fill="#13233A" opacity=".7"/><circle cx="114" cy="146" r="16" fill="#0B1424"/><circle cx="114" cy="146" r="7" fill="#E9EEF5"/><circle cx="214" cy="146" r="16" fill="#0B1424"/><circle cx="214" cy="146" r="7" fill="#E9EEF5"/>',
     build:'<rect width="320" height="180" fill="#13233A"/><rect y="140" width="320" height="40" fill="#22344F"/><rect x="60" y="60" width="70" height="80" fill="#2B4060"/><rect x="140" y="30" width="60" height="110" fill="#3A5478"/><path d="M240 140V24M240 30h66M300 30v38" stroke="#F4C152" stroke-width="5" fill="none"/>',
     weather:'<rect width="320" height="180" fill="#1B4E7A"/><circle cx="110" cy="78" r="34" fill="#F4C152"/><g fill="#E9EEF5"><ellipse cx="150" cy="104" rx="46" ry="24"/><ellipse cx="118" cy="112" rx="32" ry="18"/></g><text x="222" y="92" font-family="Space Grotesk,sans-serif" font-size="44" font-weight="700" fill="#fff">31°</text>',
     money:'<rect width="320" height="180" fill="#13233A"/><rect x="182" y="96" width="26" height="62" rx="4" fill="#5B9CFF"/><rect x="216" y="64" width="26" height="94" rx="4" fill="#2EC4B6"/><rect x="250" y="112" width="26" height="46" rx="4" fill="#F4C152"/>',
@@ -319,7 +325,7 @@ a{color:inherit}
   };
   const skills = [
     { t:'Sales & Business Development', i:'sales', s:['B2B Sales','Lead Generation','Client Acquisition','Zoho CRM','Negotiation','Quotation Management','Sales Pipeline','Customer Retention','Market Research','Digital Marketing'] },
-    { t:'Web Development', i:'web', s:['HTML','CSS','JavaScript','Python','MySQL','Responsive Design','REST APIs','Git & GitHub','GitHub Pages'] }
+    { t:'Web Development', i:'web', s:['HTML','CSS','JavaScript','React','Tailwind CSS','Python','MySQL','Responsive Design','REST APIs','Git & GitHub','GitHub Pages'] }
   ];
   const certs = [
     ['Responsive Web Design','freeCodeCamp'],
@@ -343,9 +349,10 @@ a{color:inherit}
         <ul class="feat">${p.feat.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
         <div class="tags">${p.tags.map(t => `<span>${esc(t)}</span>`).join('')}</div>
         <div class="acts">
-          <a class="btn main" href="https://${GH}.github.io/${esc(p.repo)}/" target="_blank" rel="noopener">Live demo</a>
-          <a class="btn" href="https://github.com/${GH}/${esc(p.repo)}" target="_blank" rel="noopener">Code</a>
+          ${p.live === false ? '' : `<a class="btn main" href="https://${GH}.github.io/${esc(p.repo)}/" target="_blank" rel="noopener">Live demo</a>`}
+          <a class="btn${p.live === false ? ' main' : ''}" href="https://github.com/${GH}/${esc(p.repo)}" target="_blank" rel="noopener">View code</a>
         </div>
+        ${p.live === false ? '<p class="note">Code only, no live demo.</p>' : ''}
       </div>
     </article>`).join('');
 
